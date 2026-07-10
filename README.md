@@ -86,12 +86,6 @@ python calculator.py
 
 ---
 
-## 📸 Screenshots
-
-> **Note:** Consider taking a few screenshots of your app (Standard mode, Scientific mode, and the Converter) and adding them here to showcase the beautiful UI!
-
----
-
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome!
