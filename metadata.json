@@ -1,0 +1,5 @@
+{
+  "name": "Scientific Desktop Calculator",
+  "description": "A multi-mode scientific calculator with Programmer mode, Date Calculation, and a 13-category Universal Unit Converter.",
+  "requestFramePermissions": []
+}
